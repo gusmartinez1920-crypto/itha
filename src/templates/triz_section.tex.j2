@@ -1,0 +1,20 @@
+\section{Innovation Strategy (TRIZ Methodology)}
+\label{sec:triz}
+
+Following the identification of root causes and technical contradictions in the Ishikawa phase, we applied the TRIZ (Theory of Inventive Problem Solving) methodology. This systematic approach allows for the resolution of technical trade-offs without making compromises, by applying Altshuller's 40 Inventive Principles.
+
+{% for res in results %}
+\subsection{Innovation Strategy: {{ res.compound_name }}}
+
+The technical contradiction identified for {{ res.compound_name }} was: \textbf{ {{ res.technical_contradiction }} }. 
+
+To resolve this conflict, the TRIZ engine selected the following inventive principles: \textit{ {{ res.selected_principles }} }.
+
+\begin{tcolorbox}[colback=blue!5,colframe=blue!75,title=Proposed Innovative Solutions]
+{{ res.innovative_solutions }}
+\end{tcolorbox}
+
+\textbf{Resolution Summary:} {{ res.resolution_summary }}
+
+\vfill
+{% endfor %}

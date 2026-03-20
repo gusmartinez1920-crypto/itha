@@ -1,0 +1,8 @@
+{
+    "compound_name": "Dibutyl phthalate (DBP)",
+    "compound_type": "CASE_PLASTICIZERS",
+    "technical_contradiction": "Flexibility vs Migration Resistance",
+    "selected_principles": "40. Composite Materials, 31. Porous Materials, 1. Segmentation",
+    "innovative_solutions": "1. Create a composite material (Principle 40) where the plasticizer is chemically bonded to a nano-filler to prevent migration. 2. Use Porous Materials (Principle 31) as a 'sponge' to hold the plasticizer in place.",
+    "resolution_summary": "Nanocomposite structures lock the plasticizer in the polymer matrix without losing elastic properties."
+}

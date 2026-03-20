@@ -1,0 +1,34 @@
+\section{Integrated Root Cause Analysis (Ishikawa 6M)}
+\label{sec:ishikawa}
+
+The sustainable substitution of chemical materials involves complex multidimensional barriers. In this phase of the ITHA framework, we applied the Ishikawa diagram (Fishbone) methodology, categorized by the 6M pillars (Material, Method, Machine, Manpower, Measurement, and Mother Nature), to identify the root causes preventing the immediate replacement of hazardous substances.
+
+{% for result in results %}
+\subsection{Case Study: {{ result.compound_name }}}
+
+Analysis of {{ result.compound_name }} ({{ result.compound_type }}) revealed a primary root cause identified as: \textit{ {{ result.primary_root_cause }} }.
+
+\begin{table}[h!]
+\centering
+\caption{6M Root Cause Analysis for {{ result.compound_name }}}
+\begin{tabular}{|l|p{10cm}|}
+\hline
+\textbf{Category (6M)} & \textbf{Identified Root Causes} \\ \hline
+Material & {{ result.cause_material }} \\ \hline
+Method & {{ result.cause_method }} \\ \hline
+Machine & {{ result.cause_machine }} \\ \hline
+Manpower & {{ result.cause_manpower }} \\ \hline
+Measurement & {{ result.cause_measurement }} \\ \hline
+Mother Nature & {{ result.cause_mother_nature }} \\ \hline
+\end{tabular}
+\end{table}
+
+The technical contradiction identified for subsequent TRIZ analysis is defined as: "{{ result.triz_contradiction }}".
+
+%\begin{figure}[h!]
+%\centering
+%\includegraphics[width=0.8\textwidth]{figures/{{ result.compound_name | replace(' ', '_') }}_fishbone.png}
+%\caption{Ishikawa Diagram for {{ result.compound_name }}}
+%\end{figure}
+
+{% endfor %}

@@ -1,0 +1,13 @@
+{
+    "reasoning": "Preservative substitution is blocked by efficacy requirements.",
+    "cause_material": "High purity of bio-based organic acids required for stability.",
+    "cause_method": "Complex mixing protocols for aqueous formulations.",
+    "cause_machine": "Reactor corrosion from lower pH of organic acids.",
+    "cause_manpower": "Need for micro-biology training for preservative testing.",
+    "cause_measurement": "Analytical precision in MIC (Minimum Inhibitory Concentration).",
+    "cause_mother_nature": "Ecological impact of synthetic parabens in wastewater.",
+    "primary_root_cause": "Unstable efficacy of bio-alternatives at neutral pH.",
+    "triz_contradiction": "Safety vs Antimicrobial Efficacy",
+    "compound_name": "Methylparaben (MeP)",
+    "compound_type": "CASE_PRESERVATIVES"
+}

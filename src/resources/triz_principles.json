@@ -1,0 +1,162 @@
+{
+    "1": {
+        "name": "Segmentation",
+        "description": "Divide an object into independent parts, or make it easy to disassemble."
+    },
+    "2": {
+        "name": "Taking Out",
+        "description": "Separate an interfering part or property from an object, or single out only the necessary part."
+    },
+    "3": {
+        "name": "Local Quality",
+        "description": "Change an object's structure from uniform to non-uniform; make each part fulfill a different function."
+    },
+    "4": {
+        "name": "Asymmetry",
+        "description": "Replace a symmetrical form with an asymmetrical one; if already asymmetrical, increase it."
+    },
+    "5": {
+        "name": "Merging",
+        "description": "Bring identical or similar objects together; combine operations in time or space."
+    },
+    "6": {
+        "name": "Universality",
+        "description": "Make a part or object perform multiple functions; eliminate the need for other parts."
+    },
+    "7": {
+        "name": "Nested Doll",
+        "description": "Place one object inside another; make one part pass through a cavity in another."
+    },
+    "8": {
+        "name": "Anti-Weight",
+        "description": "To compensate for weight, merge it with other objects that provide lift."
+    },
+    "9": {
+        "name": "Preliminary Anti-Action",
+        "description": "If it's necessary to do an action with both harmful and useful effects, this action should be replaced by anti-actions to control ill effects."
+    },
+    "10": {
+        "name": "Preliminary Action",
+        "description": "Perform, before it is needed, the required change of an object (either fully or partially)."
+    },
+    "11": {
+        "name": "Beforehand Cushioning",
+        "description": "Prepare emergency means beforehand to compensate for the relatively low reliability of an object."
+    },
+    "12": {
+        "name": "Equipotentiality",
+        "description": "In a potential field, limit condition changes (e.g. change operating conditions so an object doesn't need to be raised or lowered)."
+    },
+    "13": {
+        "name": "The Other Way Round",
+        "description": "Invert the action used to solve the problem (e.g. instead of cooling an object, heat it)."
+    },
+    "14": {
+        "name": "Spheroidality",
+        "description": "Instead of using rectilinear parts, use curvilinear ones; move from flat surfaces to spherical ones."
+    },
+    "15": {
+        "name": "Dynamics",
+        "description": "Allow (or design) the characteristics of an object, external environment, or process to change to be optimal at each stage of operation."
+    },
+    "16": {
+        "name": "Partial or Excessive Actions",
+        "description": "If 100 percent of an object is hard to achieve using a given solution method then, by using 'slightly less' or 'slightly more' of the same method, the problem may be considerably easier to solve."
+    },
+    "17": {
+        "name": "Another Dimension",
+        "description": "To move an object in two- or three-dimensional space; use a multi-story arrangement instead of a single-story one."
+    },
+    "18": {
+        "name": "Mechanical Vibration",
+        "description": "Cause an object to oscillate or vibrate; increase its frequency."
+    },
+    "19": {
+        "name": "Periodic Action",
+        "description": "Instead of continuous action, use periodic or pulsed actions."
+    },
+    "20": {
+        "name": "Continuity of Useful Action",
+        "description": "Carry on work continuously; make all parts of an object work at full load, all the time."
+    },
+    "21": {
+        "name": "Skipping",
+        "description": "Conduct a process, or certain stages (e.g. destructive ones) at high speed."
+    },
+    "22": {
+        "name": "Blessing in Disguise",
+        "description": "Use harmful factors (particularly, harmful effects of the environment or surroundings) to achieve a positive effect."
+    },
+    "23": {
+        "name": "Feedback",
+        "description": "Introduce feedback (referring back, cross-checking) to improve a process or action."
+    },
+    "24": {
+        "name": "Intermediary",
+        "description": "Use an intermediary carrier article or intermediary process."
+    },
+    "25": {
+        "name": "Self-service",
+        "description": "Make an object serve itself by performing auxiliary consumption functions."
+    },
+    "26": {
+        "name": "Copying",
+        "description": "Instead of an unavailable, expensive, fragile object, use simpler and inexpensive copies."
+    },
+    "27": {
+        "name": "Cheap Short-lived Objects",
+        "description": "Replace an expensive object with a multiple of inexpensive objects, compromising certain qualities (such as service life, for instance)."
+    },
+    "28": {
+        "name": "Mechanics Substitution",
+        "description": "Replace a mechanical means with a sensory (optical, acoustic, taste or smell) means."
+    },
+    "29": {
+        "name": "Pneumatics and Hydraulics",
+        "description": "Use gas and liquid parts of an object instead of solid parts (e.g. inflatable, filled with liquids)."
+    },
+    "30": {
+        "name": "Flexible Shells and Thin Films",
+        "description": "Use flexible shells and thin films instead of three-dimensional structures."
+    },
+    "31": {
+        "name": "Porous Materials",
+        "description": "Make an object porous or add porous elements (inserts, coatings, etc.)."
+    },
+    "32": {
+        "name": "Color Changes",
+        "description": "Change the color of an object or its external environment."
+    },
+    "33": {
+        "name": "Homogeneity",
+        "description": "Make objects interacting with a given object of the same material (or material with identical properties)."
+    },
+    "34": {
+        "name": "Discarding and Recovering",
+        "description": "Make portions of an object that have fulfilled their functions go away (discard by dissolving, evaporating, etc.) or modify these directly during operation."
+    },
+    "35": {
+        "name": "Parameter Changes",
+        "description": "Change an object's physical state (e.g. to a gas, liquid, or solid)."
+    },
+    "36": {
+        "name": "Phase Transitions",
+        "description": "Use phenomena occurring during phase transitions (e.g. volume changes, loss or absorption of heat, etc.)."
+    },
+    "37": {
+        "name": "Thermal Expansion",
+        "description": "Use thermal expansion (or contraction) of materials."
+    },
+    "38": {
+        "name": "Strong Oxidants",
+        "description": "Replace common air with enriched air; replace enriched air with pure oxygen."
+    },
+    "39": {
+        "name": "Inert Atmosphere",
+        "description": "Replace a normal environment with an inert one; add neutral parts to an object."
+    },
+    "40": {
+        "name": "Composite Materials",
+        "description": "Change from uniform to composite (multiple-component) materials."
+    }
+}

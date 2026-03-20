@@ -1,0 +1,13 @@
+{
+    "reasoning": "Plasticizer substitution is blocked by migration properties.",
+    "cause_material": "High migration of ATBC in flexible PVC.",
+    "cause_method": "Extrusion temperature window is too narrow.",
+    "cause_machine": "Legacy extruders require screw redesign for bio-polymers.",
+    "cause_manpower": "Workers safety during high-temperature handling.",
+    "cause_measurement": "Testing migration kinetics in fat-simulants.",
+    "cause_mother_nature": "Persistent presence of phthalates in soil biosolid.",
+    "primary_root_cause": "High migration rate of current bio-alternatives compared to DEHP.",
+    "triz_contradiction": "Flexibility vs Migration Resistance",
+    "compound_name": "Di(2-ethylhexyl) phthalate (DEHP)",
+    "compound_type": "CASE_PLASTICIZERS"
+}

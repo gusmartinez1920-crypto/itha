@@ -1,0 +1,24 @@
+\section{Process Safety and Operability Analysis (HAZOP)}
+\label{sec:hazop}
+
+To ensure the technical feasibility and safety of the proposed material substitutions, we conducted a systematic Hazard and Operability (HAZOP) study. This analysis focuses on potential deviations in the industrial process (e.g., extrusion, mixing, or storage) introduced by the new bio-based alternatives and the innovation strategies proposed in the previous phase.
+
+{% for res in results %}
+\subsection{HAZOP Analysis: {{ res.compound_name }}}
+
+The following table summarizes the identified process deviations, their potential consequences on safety and operability, and the recommended safeguards for integrating {{ res.compound_name }} alternatives.
+
+\begin{table}[h!]
+\centering
+\caption{HAZOP Findings for {{ res.compound_name }} Substitution}
+\begin{tabular}{|p{3cm}|p{4cm}|p{4cm}|p{4cm}|}
+\hline
+\textbf{Node / Parameter} & \textbf{Deviation Scenario} & \textbf{Potential Consequences} & \textbf{Recommended Safeguards} \\ \hline
+{% for item in res.hazop_results %}
+{{ item.node }} / {{ item.parameter }} & {{ item.deviation }} & {{ item.consequences }} & {{ item.safeguards }} \\ \hline
+{% endfor %}
+\end{tabular}
+\end{table}
+
+\vfill
+{% endfor %}

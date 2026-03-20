@@ -1,0 +1,16 @@
+[
+    {
+        "id": "CASE_PLASTICIZERS",
+        "name": "Plasticizers in PVC/Polymer Matrices",
+        "compounds_file": "library_plasticizers_30.csv",
+        "problem_statement": "Environmental toxicity and barrier to sustainable substitution",
+        "description": "Analysis of phthalates and their green alternatives in industrial applications."
+    },
+    {
+        "id": "CASE_PRESERVATIVES",
+        "name": "Preservatives in Cosmetics",
+        "compounds_file": "library_preservatives_28.csv",
+        "problem_statement": "Regulatory pressure and human safety concerns in cosmetic formulations",
+        "description": "Root cause analysis for paraben replacement in personal care products."
+    }
+]

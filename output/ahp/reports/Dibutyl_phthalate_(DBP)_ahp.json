@@ -1,0 +1,9 @@
+{
+    "compound_name": "Dibutyl phthalate (DBP)",
+    "score_sustainability": 9.0,
+    "score_feasibility": 6.5,
+    "score_safety": 7.5,
+    "global_score": 7.8,
+    "verdict": "RECOMMENDED (REQUIRES PH-CONTROL)",
+    "rationale": "Bio-preservatives offer a safe toxicological profile, provided that the microencapsulation handles the pH-dependency of antimicrobial efficacy."
+}

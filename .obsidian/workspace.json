@@ -1,0 +1,217 @@
+{
+  "main": {
+    "id": "92865ed06e56bd46",
+    "type": "split",
+    "children": [
+      {
+        "id": "b719602eab6268b5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "86ebe4a2c808e5f8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/Guia_Nova_Avaliacao.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Guia_Nova_Avaliacao"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "94374a283f3ae129",
+    "type": "split",
+    "children": [
+      {
+        "id": "856adcb1cbc2d3d6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "984021d73878115b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "b6c29af690f07739",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "59bb0cb6a8ff5c68",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "167f7526938f3cb6",
+    "type": "split",
+    "children": [
+      {
+        "id": "4a214a75c8552a34",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dd5d23594cffe643",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "docs/Guia_Nova_Avaliacao.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos para Guia_Nova_Avaliacao"
+            }
+          },
+          {
+            "id": "149b904925d4e853",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "docs/Guia_Nova_Avaliacao.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída para Guia_Nova_Avaliacao"
+            }
+          },
+          {
+            "id": "a4f88fe836ffc1c3",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "eda5a7c989099c9b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "4bc08a4541d39c40",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "docs/Guia_Nova_Avaliacao.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de Guia_Nova_Avaliacao"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "86ebe4a2c808e5f8",
+  "lastOpenFiles": [
+    "docs/Safety_and_Backup_Guide.md",
+    "README.md",
+    "docs/Guia_Nova_Avaliacao.md",
+    "docs",
+    "output/Results_and_Discussion.md",
+    "output/final_summary_report.md",
+    "output/case_plasticizers/Dibutoxyethyl_adipate_(DBEA)_fishbone.png",
+    "output/consolidation_summary.csv",
+    "process/consolidate_results.py",
+    "output/case_preservatives/Benzoic_acid_fishbone.png",
+    "output/case_preservatives/Benzoic_acid_full.json",
+    "output/case_preservatives/Salicylic_acid_fishbone.png",
+    "output/case_preservatives/Salicylic_acid_full.json",
+    "output/case_preservatives/Dehydroacetic_acid_fishbone.png",
+    "output/case_preservatives/Dehydroacetic_acid_full.json",
+    "output/case_preservatives/Potassium_sorbate_fishbone.png",
+    "output/case_preservatives/Potassium_sorbate_full.json",
+    "output/case_preservatives/Sorbic_acid_fishbone.png",
+    "output/case_preservatives/Sorbic_acid_full.json",
+    "output/case_preservatives/epsilon-Polylysine_fishbone.png",
+    "output/case_preservatives/epsilon-Polylysine_full.json",
+    "output/case_preservatives/Levulinic_acid_fishbone.png",
+    "output/case_preservatives/Levulinic_acid_full.json",
+    "output/case_preservatives/Resveratrol_fishbone.png",
+    "output/case_preservatives/Eugenol_fishbone.png",
+    "Lembretes/Passo a passo ITHA.md",
+    "Lembretes/ITHA — Walkthrough Final.md",
+    "Lembretes/Lembrete 1.md"
+  ]
+}
